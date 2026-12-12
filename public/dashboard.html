@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Phishy</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <div class="user-layout">
+
+        <aside class="user-sidebar">
+
+            <a href="dashboard.html" class="user-brand">PHISHY</a>
+
+            <p class="sidebar-label">USER MENU</p>
+
+            <nav>
+                <a href="dashboard.html" class="user-nav-link active">
+                    <span>⌂</span> Dashboard
+                </a>
+
+                <a href="inbox.html" class="user-nav-link">
+                    <span>✉</span> Simulations
+                </a>
+
+                <a href="learning.html" class="user-nav-link">
+                    <span>▤</span> Learning Center
+                </a>
+            </nav>
+
+            <button id="logoutBtn" class="user-logout">
+                Logout
+            </button>
+
+        </aside>
+
+
+        <main class="user-main">
+
+            <header class="user-header">
+                <div>
+                    <p class="eyebrow">PERSONAL OVERVIEW</p>
+                    <h1>Welcome back, <span id="userName">User</span>!</h1>
+                    <p>Continue building your cybersecurity awareness.</p>
+                </div>
+
+                <span class="simulation-tag">TRAINING ENVIRONMENT</span>
+            </header>
+
+
+            <section class="dashboard-intro">
+
+                <div>
+                    <h2>Stay one step ahead of cyber threats.</h2>
+
+                    <p>
+                        Practice identifying suspicious messages,
+                        understand common attack techniques and
+                        improve your security awareness.
+                    </p>
+
+                    <a href="inbox.html" class="primary-button">
+                        Start Simulations →
+                    </a>
+                </div>
+
+                <div class="intro-icon">🛡</div>
+
+            </section>
+
+
+            <section class="user-stats">
+
+                <div class="user-stat-card">
+                    <p>Total Simulations</p>
+                    <h2 id="totalAttempts">0</h2>
+                    <span>Completed attempts</span>
+                </div>
+
+                <div class="user-stat-card">
+                    <p>Safe Decisions</p>
+                    <h2 id="safeDecisions">0</h2>
+                    <span>Ignored or reported</span>
+                </div>
+
+                <div class="user-stat-card">
+                    <p>Risky Decisions</p>
+                    <h2 id="riskyDecisions">0</h2>
+                    <span>Clicked messages</span>
+                </div>
+
+            </section>
+
+
+            <section class="dashboard-bottom">
+
+                <div class="dashboard-card">
+                    <h3>Your Training</h3>
+
+                    <p>
+                        Explore realistic phishing simulations
+                        and learn how to identify suspicious messages.
+                    </p>
+
+                    <a href="inbox.html">Open Simulated Inbox →</a>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Improve Your Knowledge</h3>
+
+                    <p>
+                        Learn about phishing, social engineering,
+                        password security and other cyber threats.
+                    </p>
+
+                    <a href="learning.html">Visit Learning Center →</a>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

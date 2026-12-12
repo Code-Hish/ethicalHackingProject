@@ -1,0 +1,92 @@
+
+/* Learning Center content only */
+
+.learning-header {
+    margin-bottom: 35px;
+}
+
+.learning-header h1 {
+    margin: 14px 0 10px;
+    color: #f1f5f9;
+    font-size: 34px;
+}
+
+.learning-header p {
+    color: #b0bdcc;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.learning-content {
+    display: block;
+    max-width: 1000px;
+}
+
+.learning-card {
+    padding: 25px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #263b52;
+    border-radius: 0;
+}
+
+.learning-card:last-child {
+    border-bottom: none;
+}
+
+.learning-card h2 {
+    margin: 0 0 18px;
+    color: #67d8e8;
+    font-size: 25px;
+}
+
+.learning-card h3 {
+    margin: 24px 0 10px;
+    color: #e2e8f0;
+    font-size: 19px;
+}
+
+.learning-card p,
+.learning-card li {
+    color: #b7c4d3;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.learning-card ul {
+    padding-left: 25px;
+    margin: 10px 0;
+}
+
+.learning-card li {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    .learning-header h1 {
+        font-size: 28px;
+    }
+
+    .learning-card h2 {
+        font-size: 22px;
+    }
+
+    .learning-card p,
+    .learning-card li {
+        font-size: 16px;
+    }
+}
+
+
+.learning-card blockquote {
+    margin: 18px 0;
+    padding: 16px 20px;
+    background: #0b1929;
+    border-left: 3px solid #67d8e8;
+    border-radius: 5px;
+}
+
+.learning-card blockquote p {
+    margin: 6px 0;
+    color: #d0dbe8;
+}

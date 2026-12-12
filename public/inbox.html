@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inbox | Phishy</title>
+    <link rel="stylesheet" href="css/inbox.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="brand">PHISHY</a>
+        <span class="brand-divider"></span>
+        <span class="brand-description">Security Awareness Platform</span>
+        <a href="dashboard.html" class="back-link">← Dashboard</a>
+    </header>
+
+    <main class="inbox-layout">
+
+        <aside class="sidebar">
+            <h2>Mailbox</h2>
+            <div class="folder active">✉ Inbox <span id="messageCount">0</span></div>
+        </aside>
+
+        <section class="message-section">
+            <div class="section-heading">
+                <div>
+                    <h1>Simulated Inbox</h1>
+                    <p>Review the messages and decide what action to take.</p>
+                </div>
+                <span class="simulation-tag">TRAINING ENVIRONMENT</span>
+            </div>
+
+            <div class="message-list" id="messageList">
+                <p class="loading">Loading messages...</p>
+            </div>
+        </section>
+
+        <section class="preview-section" id="previewSection">
+            <div class="empty-preview">
+                <div class="empty-icon">✉</div>
+                <h2>Select a message</h2>
+                <p>Choose a message from your inbox to inspect it.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/inbox.js"></script>
+</body>
+</html>

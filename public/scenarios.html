@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scenarios | Phishy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+
+            <a href="admin.html" class="admin-brand">
+                PHISHY
+            </a>
+
+            <p class="sidebar-label">WORKSPACE</p>
+
+            <nav>
+
+                <a href="admin.html" class="nav-item">
+                    Dashboard
+                </a>
+
+                <a href="scenarios.html" class="nav-item active">
+                    Scenarios
+                </a>
+
+                <a href="analytics.html" class="nav-item">
+                    Analytics
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <button id="logoutBtn" class="logout-button">
+                    Log Out
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="admin-main">
+
+            <!-- Header -->
+            <header class="admin-header">
+
+                <div>
+                    <p class="header-label">WORKSPACE</p>
+                    <h1>Scenarios</h1>
+                </div>
+
+                <div class="admin-profile">
+                    <div class="profile-avatar">H</div>
+                    <span>Hisham Khuram</span>
+                </div>
+
+            </header>
+
+
+            <!-- Page Introduction -->
+            <section class="welcome-section">
+
+                <h2>Scenario Management</h2>
+
+                <p>
+                    Create, manage and organize simulated phishing
+                    scenarios for security awareness training.
+                </p>
+
+            </section>
+
+
+            <!-- Create Scenario -->
+            <section class="scenario-section">
+
+                <div class="section-heading">
+
+                    <h2>Create Phishing Scenario</h2>
+
+                    <p>
+                        Design a new simulated phishing email
+                        for awareness training.
+                    </p>
+
+                </div>
+
+
+                <form id="scenarioForm">
+
+                    <div class="scenario-form-grid">
+
+                        <div class="form-group">
+
+                            <label for="scenarioTitle">
+                                Scenario Title
+                            </label>
+
+                            <input
+                                type="text"
+                                id="scenarioTitle"
+                                placeholder="e.g. Fake Password Reset"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="scenarioSender">
+                                Sender
+                            </label>
+
+                            <input
+                                type="text"
+                                id="scenarioSender"
+                                placeholder="e.g. IT Support"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="scenarioSubject">
+                                Email Subject
+                            </label>
+
+                            <input
+                                type="text"
+                                id="scenarioSubject"
+                                placeholder="e.g. Password Expiring Soon"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="scenarioDifficulty">
+                                Difficulty
+                            </label>
+
+                            <select id="scenarioDifficulty">
+
+                                <option value="beginner">
+                                    Beginner
+                                </option>
+
+                                <option value="intermediate">
+                                    Intermediate
+                                </option>
+
+                                <option value="advanced">
+                                    Advanced
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="scenarioBody">
+                            Email Message
+                        </label>
+
+                        <textarea
+                            id="scenarioBody"
+                            rows="6"
+                            placeholder="Write the simulated phishing email..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="scenarioExplanation">
+                            Educational Explanation
+                        </label>
+
+                        <textarea
+                            id="scenarioExplanation"
+                            rows="4"
+                            placeholder="Explain the warning signs users should identify..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="create-button">
+                        Create Scenario
+                    </button>
+
+                    <p id="scenarioStatus" role="status"></p>
+
+                </form>
+
+            </section>
+
+            <section class="scenario-section">
+                <h2>Active Scenarios</h2>
+                <p>Scenarios currently available to users.</p>
+
+                <div id="activeScenarioList" class="scenario-list">
+                    <p>Loading scenarios...</p>
+                </div>
+            </section>
+
+            <section class="scenario-section">
+                <h2>Inactive Scenarios</h2>
+                <p>Deactivated scenarios that can be restored.</p>
+
+                <div id="inactiveScenarioList" class="scenario-list1">
+                    <p>No inactive scenarios.</p>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Center | Phishy</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/learning.css">
+</head>
+<body>
+
+    <div class="user-layout">
+
+        <aside class="user-sidebar">
+
+            <a href="dashboard.html" class="user-brand">PHISHY</a>
+
+            <p class="sidebar-label">USER MENU</p>
+
+            <nav>
+                <a href="dashboard.html" class="user-nav-link">
+                    <span>⌂</span> Dashboard
+                </a>
+
+                <a href="inbox.html" class="user-nav-link">
+                    <span>✉</span> Simulations
+                </a>
+
+                <a href="learning.html" class="user-nav-link active">
+                    <span>▤</span> Learning Center
+                </a>
+            </nav>
+
+            <button id="logoutBtn" class="user-logout">
+                Logout
+            </button>
+
+        </aside>
+
+        <main class="user-main">
+
+            <section class="learning-header">
+                <span class="simulation-tag">SECURITY EDUCATION</span>
+                <h1>Learning Center</h1>
+                <p>
+                    Learn how to identify common cyber threats
+                    and protect yourself online.
+                </p>
+            </section>
+
+
+<section class="learning-content">
+
+    <!-- Topic 1 -->
+    <article class="learning-card">
+        <h2>01. Recognizing Phishing Messages</h2>
+
+        <p>
+            Phishing messages are designed to look like genuine
+            communication from universities, banks, delivery services,
+            employers or other trusted organizations. Their purpose is
+            to trick you into clicking a link, sharing information or
+            opening an attachment.
+        </p>
+
+        <h3>Example message</h3>
+
+        <blockquote>
+            <p>
+                <strong>Subject:</strong> Urgent: Your University Account
+                Will Be Suspended!
+            </p>
+            <p>
+                Dear Student, your university account will be disabled
+                today due to a security issue. Click the link below
+                immediately to verify your account and avoid suspension.
+            </p>
+            <p>[Suspicious verification link]</p>
+        </blockquote>
+
+        <h3>What makes this suspicious?</h3>
+
+        <ul>
+            <li>It creates fear by threatening to suspend the account.</li>
+            <li>It pressures the recipient to act immediately.</li>
+            <li>It asks the user to verify their account through an unexpected link.</li>
+        </ul>
+
+        <h3>What should you do?</h3>
+
+        <p>
+            Do not click the link immediately. Visit the university's
+            official website directly or contact its support team
+            through a trusted channel.
+        </p>
+    </article>
+
+
+    <!-- Topic 2 -->
+    <article class="learning-card">
+        <h2>02. Social Engineering and Urgency</h2>
+
+        <p>
+            Attackers use social engineering to manipulate human
+            emotions such as fear, curiosity, trust and excitement.
+            They often pretend to be someone you know or someone
+            with authority to make you follow their instructions.
+        </p>
+
+        <h3>Example message</h3>
+
+        <blockquote>
+            <p>
+                <strong>Subject:</strong> Immediate Action Required
+            </p>
+            <p>
+                Hello, this is the IT Support Team. We detected unusual
+                activity on your account. Please reply with your
+                verification code so we can secure your account.
+            </p>
+        </blockquote>
+
+        <h3>What makes this suspicious?</h3>
+
+        <ul>
+            <li>The sender claims to represent the IT department.</li>
+            <li>The message creates urgency by mentioning unusual activity.</li>
+            <li>It asks for a verification code that should never be shared.</li>
+        </ul>
+
+        <h3>What should you do?</h3>
+
+        <p>
+            Never share passwords or verification codes through
+            messages. Contact the actual IT department using its
+            official contact details.
+        </p>
+    </article>
+
+
+    <!-- Topic 3 -->
+    <article class="learning-card">
+        <h2>03. Suspicious Links and Fake Websites</h2>
+
+        <p>
+            Phishing links often redirect users to fake websites that
+            imitate genuine login pages. These websites may look almost
+            identical to the original website but are controlled by
+            attackers.
+        </p>
+
+        <h3>Example message</h3>
+
+        <blockquote>
+            <p>
+                <strong>Subject:</strong> Your Cloud Storage Is Full
+            </p>
+            <p>
+                Your storage account has reached its limit. Sign in
+                now to prevent your files from being deleted.
+            </p>
+            <p>[Fake cloud storage login link]</p>
+        </blockquote>
+
+        <h3>What makes this suspicious?</h3>
+
+        <ul>
+            <li>The message threatens deletion of personal files.</li>
+            <li>The link may lead to a website with a misleading domain name.</li>
+            <li>The fake page may request your login credentials.</li>
+        </ul>
+
+        <h3>What should you do?</h3>
+
+        <p>
+            Check the actual website address carefully. Avoid signing
+            in through unexpected links. Instead, open the service's
+            official website or application yourself.
+        </p>
+    </article>
+
+
+    <!-- Topic 4 -->
+    <article class="learning-card">
+        <h2>04. Password Theft and Credential Phishing</h2>
+
+        <p>
+            Credential phishing is an attack in which users are tricked
+            into entering their usernames and passwords on fraudulent
+            websites. Attackers may use the stolen credentials to
+            attempt unauthorized access to accounts.
+        </p>
+
+        <h3>Example message</h3>
+
+        <blockquote>
+            <p>
+                <strong>Subject:</strong> Internship Application Update
+            </p>
+            <p>
+                Congratulations! Your application has been shortlisted.
+                Sign in to your student account to view your interview
+                schedule and download your offer letter.
+            </p>
+            <p>[View Your Offer Letter]</p>
+        </blockquote>
+
+        <h3>What makes this suspicious?</h3>
+
+        <ul>
+            <li>It uses an attractive opportunity to encourage clicking.</li>
+            <li>It asks the user to sign in through an unexpected link.</li>
+            <li>The website may imitate a genuine student or recruitment portal.</li>
+        </ul>
+
+        <h3>What should you do?</h3>
+
+        <p>
+            Access your student or recruitment portal directly.
+            Use unique passwords for different accounts. If you
+            entered your password on a suspicious website, change
+            it immediately through the official website.
+        </p>
+    </article>
+
+
+    <!-- Topic 5 -->
+    <article class="learning-card">
+        <h2>05. MFA and Verification Code Scams</h2>
+
+        <p>
+            Multi-Factor Authentication (MFA) adds another layer of
+            security to an account. However, attackers may still try
+            to trick users into sharing one-time passwords (OTPs),
+            authentication codes or approving unexpected login requests.
+        </p>
+
+        <h3>Example message</h3>
+
+        <blockquote>
+            <p>
+                <strong>Subject:</strong> Account Security Verification
+            </p>
+            <p>
+                We are updating your account security. You will receive
+                a verification code shortly. Reply with the code to
+                complete the security update.
+            </p>
+        </blockquote>
+
+        <h3>What makes this suspicious?</h3>
+
+        <ul>
+            <li>It asks the user to share a private verification code.</li>
+            <li>It pretends that sharing the code is necessary for security.</li>
+            <li>An attacker may use the code to complete a login attempt.</li>
+        </ul>
+
+        <h3>What should you do?</h3>
+
+        <p>
+            Never share OTPs or authentication codes with anyone.
+            Do not approve login requests that you did not initiate.
+            Report unexpected authentication notifications.
+        </p>
+    </article>
+
+
+    <!-- Topic 6 -->
+    <article class="learning-card">
+        <h2>06. Malicious Attachments</h2>
+
+        <p>
+            Attackers may attach harmful files to phishing messages.
+            These files can contain malware or trick users into
+            running unsafe content. The message often creates a
+            reason to open the attachment quickly.
+        </p>
+
+        <h3>Example message</h3>
+
+        <blockquote>
+            <p>
+                <strong>Subject:</strong> Your Examination Timetable
+                Is Attached
+            </p>
+            <p>
+                Dear Student, please find the updated examination
+                timetable attached. Open the document and enable
+                editing to view the complete schedule.
+            </p>
+            <p>[Updated_Exam_Timetable.docm]</p>
+        </blockquote>
+
+        <h3>What makes this suspicious?</h3>
+
+        <ul>
+            <li>The attachment arrives unexpectedly.</li>
+            <li>The message asks the user to enable editing or macros.</li>
+            <li>The sender and attachment should be verified before opening.</li>
+        </ul>
+
+        <h3>What should you do?</h3>
+
+        <p>
+            Confirm that the attachment was expected and came from
+            a genuine sender. Never enable macros or run files just
+            because a message asks you to do so.
+        </p>
+    </article>
+
+</section>
+
+        </main>
+    </div>
+
+    <script>
+        document.getElementById("logoutBtn").addEventListener("click", async () => {
+            try {
+                const response = await fetch("/api/auth/logout", {
+                    method: "POST"
+                });
+
+                if (!response.ok) {
+                    throw new Error("Logout failed");
+                }
+
+                window.location.href = "login.html";
+            } catch (error) {
+                alert("Could not log out. Please try again.");
+            }
+        });
+    </script>
+
+</body>
+</html>

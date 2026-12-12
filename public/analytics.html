@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Analytics | Phishy</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+
+            <a href="admin.html" class="admin-brand">
+                PHISHY
+            </a>
+
+            <p class="sidebar-label">WORKSPACE</p>
+
+            <nav>
+
+                <a href="admin.html" class="nav-item">
+                    Dashboard
+                </a>
+
+                <a href="scenarios.html" class="nav-item">
+                    Scenarios
+                </a>
+
+                <a href="analytics.html" class="nav-item active">
+                    Analytics
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <button id="logoutBtn" class="logout-button">
+                    Log Out
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="admin-main">
+
+            <!-- Header -->
+            <header class="admin-header">
+
+                <div>
+                    <p class="header-label">REPORTING</p>
+                    <h1>Analytics</h1>
+                </div>
+
+                <div class="admin-profile">
+                    <div class="profile-avatar">H</div>
+                    <span>Hisham Khuram</span>
+                </div>
+
+            </header>
+
+
+            <!-- Introduction -->
+            <section class="welcome-section">
+
+                <h2>Simulation Analytics</h2>
+
+                <p>
+                    Analyze user interactions, phishing awareness
+                    and overall simulation performance.
+                </p>
+
+            </section>
+
+
+            <!-- Analytics Statistics -->
+            <section class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Total Attempts</p>
+                    <h2 id="analyticsAttempts">--</h2>
+                    <span>Total simulation interactions</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Reported Messages</p>
+                    <h2 id="analyticsReported">--</h2>
+                    <span>Messages identified as suspicious</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Clicked Messages</p>
+                    <h2 id="analyticsClicked">--</h2>
+                    <span>Users who clicked simulated messages</span>
+                </div>
+
+            </section>
+
+            <section class="scenario-section">
+                <h2>Simulation Action Distribution</h2>
+                <p>Breakdown of user responses to phishing scenarios.</p>
+
+                <div style="max-width: 450px; margin: 25px auto;">
+                    <canvas id="actionChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Performance Overview -->
+            <section class="activity-section">
+
+                <div class="section-heading">
+                    <h2>Simulation Performance</h2>
+
+                    <p>
+                        Understand how users interact with
+                        simulated phishing messages.
+                    </p>
+                </div>
+
+                <div style="height: 520px; position: relative;">
+                    <canvas id="scenarioPerformanceChart"></canvas>
+                </div>
+
+            </section>
+
+
+            <!-- Awareness Overview -->
+            <section class="activity-section">
+
+                <div class="section-heading">
+                    <h2>Security Awareness Overview</h2>
+
+                    <p>
+                        Monitor user awareness and their ability
+                        to recognize suspicious messages.
+                    </p>
+                </div>
+
+                <div class="awareness-metric">
+                <div class="awareness-heading">
+                    <span>Safe Response Rate</span>
+                    <strong id="safeRate">0%</strong>
+                </div>
+                <div class="awareness-track">
+                    <div id="safeBar" class="awareness-fill safe-fill"></div>
+                </div>
+                    <p>Users who reported or ignored suspicious messages.</p>
+                </div>
+
+                <div class="awareness-metric">
+                    <div class="awareness-heading">
+                        <span>Risky Response Rate</span>
+                        <strong id="riskyRate">0%</strong>
+                    </div>
+                    <div class="awareness-track">
+                        <div id="riskyBar" class="awareness-fill risky-fill"></div>
+                    </div>
+                    <p>Users who clicked suspicious messages.</p>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>
